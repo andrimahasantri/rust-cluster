@@ -1,0 +1,12 @@
+# Abaikan folder build lokal agar Docker build cepat
+target/
+
+# Abaikan file Git dan editor
+.git
+.gitignore
+.vscode
+.idea
+
+# Abaikan file environment lokal
+.env
+*.md

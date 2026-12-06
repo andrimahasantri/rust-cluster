@@ -1,0 +1,13 @@
+# Folder hasil kompilasi Rust (sangat besar, wajib di-ignore)
+/target
+
+# File environment & rahasia (jika nanti ada)
+.env
+.env.*
+
+# File bawaan OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
